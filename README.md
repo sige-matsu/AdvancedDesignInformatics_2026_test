@@ -1,1 +1,3 @@
 # AdvancedDesignInformatics_2026_test
+
+これはテスト用のテキストです．

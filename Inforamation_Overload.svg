@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <radialGradient id="faceGrad" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFE46B" />
+      <stop offset="70%" stop-color="#FFC633" />
+      <stop offset="100%" stop-color="#F29E1D" />
+    </radialGradient>
+
+    
+    <linearGradient id="burstGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#FF5252" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#FFCA28" stop-opacity="0.88" />
+      <stop offset="70%" stop-color="#40C4FF" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#7C4DFF" stop-opacity="0.0" />
+    </linearGradient>
+
+    
+    <linearGradient id="innerHeadGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#4A2805" />
+      <stop offset="60%" stop-color="#6E3D0B" />
+      <stop offset="100%" stop-color="#9A5915" />
+    </linearGradient>
+
+    
+    <clipPath id="insideHeadClip">
+      <path d="M 0 0 L 512 0 L 512 240 L 401 240 A 145 30 0 0 1 111 240 L 0 240 Z" />
+    </clipPath>
+
+    
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  
+  <ellipse cx="256" cy="240" rx="145" ry="30" fill="url(#innerHeadGrad)" stroke="#7A440A" stroke-width="8" />
+
+  
+  <g clip-path="url(#insideHeadClip)">
+    
+    <path d="M 118 258 Q 105 130 70 30 L 442 30 Q 407 130 394 258 Z" fill="url(#burstGrad)" />
+
+    
+    <g transform="translate(365, 55) rotate(18)">
+      <polygon points="15,0 0,25 12,25 8,45 28,18 15,18" fill="#FFD600" stroke="#7A4F00" stroke-width="2" />
+    </g>
+    <g transform="translate(275, 130)">
+      <circle cx="0" cy="0" r="14" fill="#90A4AE" stroke="#455A64" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="6" fill="#ECEFF1" />
+      <path d="M -3,-20 L 3,-20 L 4,-14 L -4,-14 Z M -3,20 L 3,20 L 4,14 L -4,14 Z M -20,-3 L -20,3 L -14,4 L -14,-4 Z M 20,-3 L 20,3 L 14,4 L 14,-4 Z" fill="#607D8B" />
+    </g>
+    <circle cx="150" cy="65" r="5" fill="#FF4081" />
+    <circle cx="330" cy="45" r="4" fill="#00E676" />
+    <rect x="115" y="130" width="12" height="6" rx="2" fill="#448AFF" transform="rotate(-35 115 130)" />
+    <rect x="385" y="125" width="14" height="6" rx="2" fill="#FF9100" transform="rotate(28 385 125)" />
+    <text x="158" y="95" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#FF5252" transform="rotate(-18 158 95)">?</text>
+    <text x="382" y="168" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#2979FF" transform="rotate(22 382 168)">?</text>
+
+    
+    <g filter="url(#shadow)">
+      
+      <g transform="translate(215, 42)">
+        <rect x="0" y="0" width="76" height="46" rx="14" fill="#29B6F6" stroke="#0277BD" stroke-width="3" />
+        <polygon points="18,45 34,45 16,58" fill="#29B6F6" stroke="#0277BD" stroke-width="3" stroke-linejoin="round" />
+        <rect x="16" y="42" width="19" height="6" fill="#29B6F6" />
+        <circle cx="22" cy="23" r="4.5" fill="#FFFFFF" />
+        <circle cx="38" cy="23" r="4.5" fill="#FFFFFF" />
+        <circle cx="54" cy="23" r="4.5" fill="#FFFFFF" />
+        
+        <rect x="52" y="-12" width="44" height="26" rx="13" fill="#FF1744" stroke="#B71C1C" stroke-width="2" />
+        <text x="74" y="6" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">99+</text>
+      </g>
+
+      
+      <g transform="translate(132, 138) rotate(-14)">
+        <rect x="0" y="0" width="52" height="36" rx="5" fill="#FFFFFF" stroke="#546E7A" stroke-width="2.5" />
+        <polyline points="2,2 26,21 50,2" fill="none" stroke="#546E7A" stroke-width="2.5" stroke-linejoin="round" />
+      </g>
+
+      
+      <g transform="translate(238, 130)">
+        <path d="M -22,-8 Q 0,-26 22,-8" fill="none" stroke="#0288D1" stroke-width="4.5" stroke-linecap="round" />
+        <path d="M -14,2 Q 0,-10 14,2" fill="none" stroke="#0288D1" stroke-width="4.5" stroke-linecap="round" />
+        <circle cx="0" cy="10" r="4.5" fill="#0288D1" />
+      </g>
+
+      
+      <text x="292" y="130" font-family="Arial, sans-serif" font-size="38" font-weight="900" fill="#1E88E5" transform="rotate(12 292 130)">#</text>
+
+      
+      <g transform="translate(310, 148) rotate(14)">
+        <rect x="0" y="0" width="52" height="36" rx="9" fill="#FF1744" stroke="#B71C1C" stroke-width="2.5" />
+        <polygon points="21,10 37,18 21,26" fill="#FFFFFF" />
+      </g>
+
+      
+      <g transform="translate(185, 182) rotate(-8)">
+        <polygon points="24,0 48,40 0,40" fill="#FFD600" stroke="#7A4F00" stroke-width="2.5" stroke-linejoin="round" />
+        <rect x="21.5" y="12" width="5" height="14" rx="2.5" fill="#5D350A" />
+        <circle cx="24" cy="32" r="3" fill="#5D350A" />
+      </g>
+
+      
+      <text x="235" y="246" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#1565C0" transform="rotate(-10 235 246)">@</text>
+
+      
+      <g transform="translate(95, 112)">
+        <circle cx="18" cy="18" r="18" fill="#FF5252" stroke="#B71C1C" stroke-width="2.5" />
+        <rect x="15" y="7" width="6" height="13" rx="3" fill="#FFFFFF" />
+        <circle cx="18" cy="26" r="3.2" fill="#FFFFFF" />
+      </g>
+
+      
+      <g transform="translate(148, 224) rotate(-18)">
+        <rect x="0" y="0" width="44" height="34" rx="7" fill="#FF4081" stroke="#AD1457" stroke-width="2.5" />
+        <path d="M 22,26 C 22,26 10,18 10,12 C 10,8.5 13,6 16,6 C 18.5,6 20.5,7.5 22,9.5 C 23.5,7.5 25.5,6 28,6 C 31,6 34,8.5 34,12 C 34,18 22,26 22,26 Z" fill="#FFFFFF" />
+      </g>
+
+      
+      <g transform="translate(335, 196) rotate(22)">
+        <rect x="0" y="0" width="40" height="48" rx="4" fill="#FFFFFF" stroke="#607D8B" stroke-width="2.5" />
+        <line x1="8" y1="12" x2="32" y2="12" stroke="#607D8B" stroke-width="3" stroke-linecap="round" />
+        <line x1="8" y1="22" x2="32" y2="22" stroke="#607D8B" stroke-width="3" stroke-linecap="round" />
+        <line x1="8" y1="32" x2="24" y2="32" stroke="#607D8B" stroke-width="3" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+
+  
+  <path d="M 111 240
+           C 100 375, 160 468, 256 468
+           C 352 468, 412 375, 401 240
+           A 145 30 0 0 1 111 240 Z" fill="url(#faceGrad)" stroke="#7A440A" stroke-width="8" stroke-linejoin="round" />
+
+  
+  <path d="M 111 240 A 145 30 0 0 0 401 240" fill="none" stroke="#FFE46B" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+  <path d="M 111 240 A 145 30 0 0 0 401 240" fill="none" stroke="#7A440A" stroke-width="8" stroke-linecap="round" />
+
+  
+  <path d="M 155 298 Q 185 278 215 288" fill="none" stroke="#6E3B00" stroke-width="10" stroke-linecap="round" />
+  
+  <path d="M 357 298 Q 327 278 297 288" fill="none" stroke="#6E3B00" stroke-width="10" stroke-linecap="round" />
+
+  
+  <g transform="translate(192, 344)">
+    <circle cx="0" cy="0" r="39" fill="#FFFFFF" stroke="#7A440A" stroke-width="5" />
+    <path d="M 0,0
+             C 6,0 8,-8 0,-11
+             C -12,-14 -18,-2 -14,10
+             C -8,24 12,26 22,12
+             C 32,-4 26,-26 4,-30" fill="none" stroke="#6E3B00" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+
+  
+  <g transform="translate(320, 344)">
+    <circle cx="0" cy="0" r="39" fill="#FFFFFF" stroke="#7A440A" stroke-width="5" />
+    <path d="M 0,0
+             C -6,0 -8,-8 0,-11
+             C 12,-14 18,-2 14,10
+             C 8,24 -12,26 -22,12
+             C -32,-4 -26,-26 -4,-30" fill="none" stroke="#6E3B00" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+
+  
+  <path d="M 206 426 Q 256 382 306 426 Q 256 418 206 426 Z" fill="#6E3B00" stroke="#5D3000" stroke-width="4" stroke-linejoin="round" />
+  
+  <path d="M 224 414 Q 256 398 288 414 Q 256 410 224 414 Z" fill="#FFFFFF" />
+</svg>
